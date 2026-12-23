@@ -1,0 +1,6 @@
+{
+  "name": "VR_Musician",
+  "description": "VR_Musician — independent creator of music tools, AI companions, and virtual worlds for AltspaceVR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
